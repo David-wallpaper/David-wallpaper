@@ -60,7 +60,7 @@ A personal game development project inspired by classic animation aesthetics, fo
 <b>Programming Languages</b>
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,cs&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,cs,rust&theme=dark" />
 </p>
 
 <b>Databases</b>
